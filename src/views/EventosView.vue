@@ -289,7 +289,7 @@ const itens = ref([
   },
   {
     id: 4,
-    titulo: 'IV Fórum da Extensão do IFCE',
+    titulo: 'I V Fórum da Extensão do IFCE',
     categoria: 'Eventos & Feiras',
     local: 'Boa Viagem & Tauá - CE',
     ano: '2026',

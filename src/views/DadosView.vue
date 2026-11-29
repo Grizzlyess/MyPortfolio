@@ -317,7 +317,7 @@ const projetos = ref([
     destaque: 'Base histórica utilizada para comparação de evolução entre as edições do festival.',
     tecnologias: ['Análise Quantitativa', 'Análise Qualitativa', 'Planilhas', 'BI'],
     linkDemo: '',
-    linkPdf: 'https://drive.google.com/file/d/1S_xuwdsDCZDaSdkkSqWWD6PFinM88k0c/view?usp=sharing',
+    linkPdf: 'https://drive.google.com/file/d/17ntsFBEvM41AxXBYaLSJBXk2dCIEL2Z-/view?usp=sharing',
     labelPdf: 'Ver Relatório',
     linkRepo: '',
   },
