@@ -48,6 +48,12 @@ const Experience = ref([
         title: 'Analista/Cientista de Dados',
         company: 'IFCE',
         duration: 'Jan 2024 - Dec 2024'
+    },
+        {
+        id: 4,
+        title: 'Bolsista – Residência em TIC – Computação em Nuvem',
+        company: 'IFCE | Programa Capacita Brasil',
+        duration: 'Abr 2025 - Ago 2025'
     }
 ])
 </script>
