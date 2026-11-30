@@ -70,7 +70,7 @@ const Articles = ref([
     id: 2,
     title: "Empregabilidade e Formandos: o impacto da localização do campus na inserção profissional de egressos de cursos TIC do IFCE",
     conference: "ERBASE ",
-    link: "https://sol.sbc.org.br/index.php/eries/article/view/38235"
+    link: "https://sol.sbc.org.br/index.php/erbase/article/view/46312"
   }
 
 ]);
