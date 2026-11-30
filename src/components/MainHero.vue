@@ -17,7 +17,7 @@
             
             <!-- LADO DIREITO: IMAGEM -->
             <div class="lg:col-span-7 flex justify-center items-start relative w-full mt-6 lg:mt-0">
-                <figure class="relative w-full flex justify-center items-start z-10 lg:-mt-16">
+                <figure class="relative w-full flex justify-center items-start z-10 lg:-mt-8">
                     <img 
                         src="../assets/perfil.png" 
                         alt="Hero Picture" 

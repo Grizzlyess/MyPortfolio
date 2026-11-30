@@ -19,11 +19,11 @@
     </div>
 
 
-    <div class="flex-1 relative w-full flex justify-center mt-4 lg:mt-4 lg:min-h-[120px]" data-aos="zoom-in">
+    <div class="flex-1 relative w-full flex justify-center mt-4 lg:mt-4 lg:min-h-[120px]">
       <img 
         src="../assets/kuromi.png" 
         alt="Kuromi" 
-        class="w-36 lg:w-48 lg:max-w-none h-auto object-contain lg:absolute lg:-bottom-5 lg:left-1/2 lg:-translate-x-1/2 transition-transform duration-300 hover:scale-105"
+        class="w-36 lg:w-48 lg:max-w-none h-auto object-contain lg:absolute lg:-bottom-10 lg:left-1/2 lg:-translate-x-1/2 transition-transform duration-300 hover:scale-105"
       />
     </div>
   </div>
